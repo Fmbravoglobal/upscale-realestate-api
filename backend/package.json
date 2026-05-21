@@ -2,10 +2,10 @@
   "name": "upscale-realestate-api",
   "version": "1.0.0",
   "description": "UpScale RealEstate Platform - REST API Backend",
-  "main": "src/app.js",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node src/app.js",
-    "dev": "nodemon src/app.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
     "test": "jest --forceExit --detectOpenHandles",
     "test:coverage": "jest --coverage --forceExit",
     "lint": "eslint src/ --ext .js",
